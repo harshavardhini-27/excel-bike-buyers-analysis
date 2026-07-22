@@ -15,3 +15,5 @@ Microsoft Excel (Pivot Tables, Charts)
 
 ## File
 `final_Excel_Project_Dataset.xlsx`
+
+![Excel Dashboard](images/dashboard.png)
